@@ -138,7 +138,7 @@ It must come before the <body> tag.
         width: 100%;
         height: 100%;
         /* Semi-transparent black overlay (40% opacity) */
-        background: rgba(8, 8, 8, 0.411);
+        background: rgba(0, 0, 0, 0.205);
         /* Places overlay above the video but below the text */
         z-index: 1;
       }
@@ -150,7 +150,7 @@ It must come before the <body> tag.
       .hero-content {
         position: relative;
         z-index: 2;
-        color: rgb(248, 239, 239);
+        color: rgb(248, 244, 244);
         text-align: center;
         /* Vertically centers the content using top + transform trick */
         top: 50%;
@@ -245,7 +245,7 @@ It must come before the <body> tag.
  */
 
       .card-section {
-        background-color: #ad5d5d;
+        background: linear-gradient(to right, #06cef1, #d9e70d, orange);
         padding: 80px 24px;
         text-align: center;
       }
@@ -347,7 +347,7 @@ It must come before the <body> tag.
       }
 
       .footer p {
-        font-size: 0.9rem;
+        font-size: 1.4rem;
         color: #aaa;
       }
 
@@ -396,12 +396,12 @@ Contains all visible content of the webpage.
  Source file for the video.
  In a real project this path must point to an actual video file.
  -->
-        <source src="/DAY-2/videos/hero-furniture-bg13.mp4" type="video/mp4" />
+        <source src="/DAY-2/video/hero-inside-lobby-bg14.mp4" type="video/mp4" />
         <!-- Fallback text shown if browser doesn't support video -->
         Your browser does not support the video tag.
       </video>
       <div class="hero-content">
-        <h1>Your Place for Everything Furniture and Landscaping</h1>
+        <h1>Your Place for Everything for landscaping and furniture needs</h1>
         <p>
           We design and create inviting outdoor environments for your home and
           gatherings.
@@ -411,16 +411,16 @@ Contains all visible content of the webpage.
           <a href="#cards" class="btn">Learn More</a>
           <!-- External links to other pages (cheatsheets) -->
           <a
-            href="/DAY-2/Helper-sheets/COITB_CSS_Exam_helper.pdf"
+            href="/DAY-2/Helper-sheet/COITB_CSS_Exam_helper.pdf"
             class="btn btn-dark"
             >CSS Cheatsheet</a
           >
           <a
-            href="/DAY-2/Helper-sheets/COITB_JavaScript_Exam_helper.pdf"
+            href="/DAY-2/Helper-sheet/COITB_JavaScript_Exam_helper.pdf"
             class="btn btn-dark"
             >JS Cheatsheet</a
           >
-          <a href="/DAY-3/intake.html" class="btn btn-light">Contact Us</a>
+          <a href="" class="btn btn-light">Contact Us</a>
         </div>
       </div>
     </section>
@@ -437,7 +437,7 @@ Contains all visible content of the webpage.
         <!-- Card 1 -->
         <div class="card">
           <img
-            src="/DAY-2/images/hero-landscaping-bg11.jpeg"
+            src="/DAY-2/image/hero-landscaping-bg11.jpeg"
             alt="Shrubs and Plants"
           />
           <div class="card-content">
@@ -453,7 +453,7 @@ Contains all visible content of the webpage.
         <!-- Card 2 -->
         <div class="card">
           <img
-            src="/DAY-2/images/outside-furniture-card-2.jpeg"
+            src="/DAY-2/image/outside-furniture-card-2.jpeg"
             alt="Backyard Coverings"
           />
           <div class="card-content">
@@ -468,7 +468,7 @@ Contains all visible content of the webpage.
 
         <!-- Card 3 -->
         <div class="card">
-          <img src="/DAY-2/images/outside-furniture-card.jpeg" alt="Walking Paths" />
+          <img src="/DAY-2/image/outside-furniture-card.jpeg" alt="Walking Paths" />
           <div class="card-content">
             <h3>Walking Paths</h3>
             <p>
@@ -482,7 +482,7 @@ Contains all visible content of the webpage.
         <!-- Card 4 -->
         <div class="card">
           <img
-            src="/DAY-2/images/outside-landscape-card.jpeg"
+            src="/DAY-2/image/outside-landscape-card.jpeg"
             alt="Ambience and Lighting"
           />
           <div class="card-content">
@@ -508,7 +508,7 @@ Contains all visible content of the webpage.
  <span id="year"></span> will be filled dynamically by JavaScript.
  -->
       <p>
-        &copy; <span id="year"></span> Eras Furniture &amp; Landscape. All
+        &copy; <span id="year"></span> VETBOSS Furniture &amp; Landscape. All
         rights reserved.
       </p>
     </footer>
